@@ -4,6 +4,8 @@ This project was firstely created to satisfy my personal purpose of studying som
 Then, I decided to create this project to use all those technology.
 I decided to implement a CQRS, because is a powerfull architecteru pattern to work with nowadays.
 
+**This application is for a like button functionality.**
+
 ## Project Details
 Contextualizing details, below is a simple diagram to explain a bit what's implemented:
 
@@ -41,6 +43,7 @@ WritableRESTAPI is a REST API responsible for persist data into Relational datab
      <ol>
         <li>With prompt opened at CQRS_Study_Project folder type <b>docker build -f "dockerfile.wrt" . -t writable:latest</b></li>
         <li>With build done, type <b>docker run -it -d -p 8080:80 writable:latest</b></li>
+        <li>Access API at http://localhost:8080/swagger</li>
      </ol>
    </li>
 </ol>
@@ -80,6 +83,7 @@ RestAPIDBQUeryUpdate is a REST API responsible for updating MongoDB database. I'
      <ol>
         <li>With prompt opened at CQRS_Study_Project folder type <b>docker build -f “dockerfile.upd” . -t updatable:latest</b></li>
         <li>With build done, type <b>docker run -it -d -p 8081:80 updatable:latest</b></li>
+        <li>Access API at http://localhost:8081/swagger</li>
      </ol>
    </li>
 </ol>
@@ -111,6 +115,7 @@ GraphQLAPI is a Graph QL API implemented for reading the NoSQL Database for end 
      <ol>
         <li>With prompt opened at CQRS_Study_Project folder type <b>docker build -f “dockerfile.gql” . -t queryapp:latest</b></li>
         <li>With build done, type <b>docker run -it -d -p 8082:80 queryapp:latest</b></li>
+        <li>Access GraphQL at http://localhost:8082/ui/playground</li>
      </ol>
    </li>
 </ol>
