@@ -5,7 +5,10 @@ Then, I decided to create this project to use all those technology.
 I decided to implement a CQRS, because is a powerfull architecteru pattern to work with nowadays.
 
 **This application is for a like button functionality.**
+
 **I know I should implement tests, but it was a study project with another purpose.**
+
+**As I've used Entity Framework to relational DB, it's easy to change for running into SQLServer. If you need some help for doing it, contact-me.**
 
 ## Project Details
 Contextualizing details, below is a simple diagram to explain a bit what's implemented:
