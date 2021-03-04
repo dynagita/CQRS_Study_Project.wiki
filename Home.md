@@ -37,6 +37,7 @@ WritableRESTAPI is a REST API responsible for persist data into Relational datab
 }
 </code></pre>
 </li>
+   <li>Access Nuget Package Console and type: <b>Update-Database</b> for creating MySql database
    <li>Compile and run.</li>
    <li>
      Docker
