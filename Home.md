@@ -120,3 +120,9 @@ GraphQLAPI is a Graph QL API implemented for reading the NoSQL Database for end 
 
 If you'd like to discuss a lit bit more about this project I'll be glad if you get in touch with me for present project in person and get some new ideas for getting knowledge.
 Then, be free to contact me at dynagita@gmail.com and let's discuss about it!
+
+### Social
+<ul>
+  <li><a href="https://www.linkedin.com/in/daniel-yanagita-88860770/" target="_blank">Linked In</a></li>
+  <li><a href="https://twitter.com/Daniel_Yanagita" target="_blank">Twitter</a></li>
+</ul>
