@@ -14,7 +14,6 @@ Contextualizing details, below is a simple diagram to explain a bit what's imple
 ![](https://github.com/dynagita/CQRS_Study_Project/blob/WikiImages/projectContext.png)
 ### WritableRESTAPI
 WritableRESTAPI is a REST API responsible for persist data into relational database and command that event to RabbitMQ.
-#### Running Code
 
 ### RestAPIDbQueryUpdate
 RestAPIDBQUeryUpdate is a service responsible for updating MongoDB database, then, this project is responsible for consuming an event from RabbitMQ and persist it into a MongoDB database.
@@ -22,6 +21,24 @@ RestAPIDBQUeryUpdate is a service responsible for updating MongoDB database, the
 ### GraphQLAPI
 GraphQLAPI is a Graph QL API implemented for reading the NoSQL Database for end user.
 
+
+### Running Applications
+Running this project is a quite simple, you only needs:
+* Ensure you have already installed docker and docker-compose
+* Clone main branch
+* Access your favorite command line editor
+* Access cloned directory:
+<pre>
+  <code>
+cd PATH_TO_CLONED_DIRECTORY
+  </code>
+</pre>
+* Execute:
+<pre>
+  <code>
+docker-compose up
+  </code>
+</pre>
 
 ### Discussion
 
